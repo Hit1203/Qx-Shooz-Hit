@@ -1,0 +1,24 @@
+import React from "react";
+
+function Home() {
+  return (
+    <div className="mt-37">
+      {/* div 1 home page */}
+      <div className="">
+        <img
+          src="https://qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=180%20180w%2075h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=360%20360w%20150h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=540%20540w%20225h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=720%20720w%20300h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=900%20900w%20375h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1080%201080w%20450h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1296%201296w%20540h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1512%201512w%20630h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1728%201728w%20720h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553%201948w%20812h"
+          alt="Hero Image"
+          className="w-full h-auto"
+        />
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center">
+          <h1>STEP INTO STYLE</h1>
+          <h2>
+            Discover The Latest <br>Trends in footwear</br>
+          </h2>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Home;

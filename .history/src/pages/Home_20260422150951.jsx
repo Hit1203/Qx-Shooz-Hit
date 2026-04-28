@@ -1,0 +1,54 @@
+import React from "react";
+import { FiArrowRight } from "react-icons/fi";
+
+function Home() {
+  return (
+    <div className="mt-37">
+      {/* div 1 home page */}
+      <div className="flex bg-black relative">
+        <img
+          src="https://qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=180%20180w%2075h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=360%20360w%20150h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=540%20540w%20225h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=720%20720w%20300h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=900%20900w%20375h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1080%201080w%20450h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1296%201296w%20540h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1512%201512w%20630h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1728%201728w%20720h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553%201948w%20812h"
+          alt="Hero Image"
+          className="w-full h-auto opacity-55"
+        />
+        <div className="absolute mt-30 right-40  text-white">
+          <h1>STEP INTO STYLE</h1>
+          <h2 className="text-6xl font-bold mt-5 mb-5 ">
+            Discover The Latest <br />
+            Trends In Footwear
+          </h2>
+          <p className="text-2xl mt-10 mb-10">
+            From classic sneakers to trendy boots our <br />
+            collection has something for everyone
+          </p>
+          <button className=" flex gap-2.5 px-3 py-2 bg-red-900 ">
+            SHOP NOW <FiArrowRight className="mt-1.5" />
+          </button>
+        </div>
+      </div>
+      {/* 2 */}
+      <div className="flex bg-black relative">
+        <img
+          src="https://qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=180%20180w%2075h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=360%20360w%20149h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=540%20540w%20224h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=720%20720w%20298h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=900%20900w%20373h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=1080%201080w%20448h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=1296%201296w%20537h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=1512%201512w%20627h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=1728%201728w%20716h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552%201940w%20804h"
+          className="w-full h-auto opacity-55"
+        />
+        <div className="absolute mt-30 right-40  text-white">
+          <h1>ELEVATE YOUR LOOK</h1>
+          <h2 className="text-6xl font-bold mt-5 mb-5 ">
+            Find The Perfect Pair <br />
+            Of Shoes To Complete.
+          </h2>
+          <p className="text-2xl mt-10 mb-10">
+            Expoler  <br />
+            collection has something for everyone
+          </p>
+          <button className=" flex gap-2.5 px-3 py-2 bg-red-900 ">
+            SHOP NOW <FiArrowRight className="mt-1.5" />
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Home;

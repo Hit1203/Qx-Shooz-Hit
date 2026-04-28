@@ -1,0 +1,15 @@
+import React from 'react'
+
+function Footer() {
+  return (
+    
+      <footer className="bg-gray-800 text-white py-6 mt-10">
+        <div classname="flex flex-col md:flex-row items-center justify-between container mx-auto px-4 ">
+            <div class
+            </div>
+      </footer>
+    
+  )
+}
+
+export default Footer

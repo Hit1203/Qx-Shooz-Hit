@@ -1,0 +1,180 @@
+import React from "react";
+import { FiArrowRight } from "react-icons/fi";
+// Import Swiper React components
+import { Swiper, SwiperSlide } from "swiper/react";
+
+// Import Swiper styles
+import "swiper/css";
+import "swiper/css/pagination";
+// import "swiper/css/navigation";
+import { Autoplay, Pagination } from "swiper/modules";
+
+function Home() {
+  return (
+    <div className="mt-37">
+      <Swiper
+        spaceBetween={30}
+        centeredSlides={true}
+        autoplay={{
+          delay: 2500,
+          disableOnInteraction: false,
+        }}
+        pagination={{
+          clickable: true,
+        }}
+        // navigation={true}
+        modules={[Autoplay, Pagination]}
+        className="mySwiper"
+      >
+        <SwiperSlide>
+          {/* div 1 home page */}
+          <div className="flex bg-black relative">
+            <img
+              src="https://qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=180%20180w%2075h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=360%20360w%20150h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=540%20540w%20225h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=720%20720w%20300h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=900%20900w%20375h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1080%201080w%20450h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1296%201296w%20540h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1512%201512w%20630h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553&width=1728%201728w%20720h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-1.png?v=1731045553%201948w%20812h"
+              alt="Hero Image"
+              className="w-full h-150 opacity-55"
+            />
+            <div className="absolute mt-30 right-40  text-white">
+              <h1>STEP INTO STYLE</h1>
+              <h2 className="text-6xl font-bold mt-5 mb-5 ">
+                Discover The Latest <br />
+                Trends In Footwear
+              </h2>
+              <p className="text-2xl mt-10 mb-10">
+                From classic sneakers to trendy boots our <br />
+                collection has something for everyone.
+              </p>
+              <button className=" flex gap-2.5 px-3 py-2 bg-red-900 ">
+                SHOP NOW <FiArrowRight className="mt-1.5" />
+              </button>
+            </div>
+          </div>
+        </SwiperSlide>
+        <SwiperSlide>
+          <div className="flex bg-black relative">
+            <img
+              src="https://qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=180%20180w%2075h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=360%20360w%20149h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=540%20540w%20224h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=720%20720w%20298h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=900%20900w%20373h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=1080%201080w%20448h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=1296%201296w%20537h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=1512%201512w%20627h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552&width=1728%201728w%20716h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-2.png?v=1731045552%201940w%20804h"
+              className="w-full h-150 opacity-55"
+            />
+            <div className="absolute mt-30 right-40  text-white">
+              <h1>ELEVATE YOUR LOOK</h1>
+              <h2 className="text-6xl font-bold mt-5 mb-5 ">
+                Find The Perfect Pair <br />
+                Of Shoes To Complete.
+              </h2>
+              <p className="text-2xl mt-10 mb-10">
+                Explore our wide range of style, colors, and <br />
+                materials to find the perfect shoes for any Occasion.
+              </p>
+              <button className=" flex gap-2.5 px-3 py-2 bg-red-900 ">
+                SHOP NOW <FiArrowRight className="mt-1.5" />
+              </button>
+            </div>
+          </div>
+        </SwiperSlide>
+        <SwiperSlide>
+          <div className="flex bg-black relative">
+            <img
+              src="https://qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=180%20180w%2075h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=360%20360w%20149h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=540%20540w%20224h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=720%20720w%20298h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=900%20900w%20373h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=1080%201080w%20448h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=1296%201296w%20537h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=1512%201512w%20627h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552&width=1728%201728w%20716h,%20//qx-shooz.myshopify.com/cdn/shop/files/banner-3.png?v=1731045552%201940w%20804h"
+              className="w-full h-150 opacity-55"
+            />
+            <div className="absolute mt-30 left-30  text-white">
+              <h1>COMFORT MEETS FASHION</h1>
+              <h2 className="text-6xl font-bold mt-5 mb-5 ">
+                Discover Shoes That Look
+                <br />
+                Great And Feel Even Better.
+              </h2>
+              <p className="text-2xl mt-10 mb-10">
+                Oue Colletion features comfortable and Stylish footwear <br />
+                designed to keep your feet happy all day long.
+              </p>
+              <button className=" flex gap-2.5 px-3 py-2 bg-red-900 ">
+                SHOP NOW <FiArrowRight className="mt-1.5" />
+              </button>
+            </div>
+          </div>
+        </SwiperSlide>
+      </Swiper>
+
+      {/* page 2 */}
+      <div className="flex">
+        <div className="relative mt-18 justify-center  flex w-120 h-70 ml-10 mb-15 gap-10">
+          <div className="absolute text-black left-15 mt-15">
+            <h1 className="font-semibold">TRANDING</h1>
+            <p className="font-bold text-3xl mt-4 mb-4">
+              Men <br /> Collections
+            </p>
+            <button className="underline text-orange-900">SHOP NOW</button>
+          </div>
+          <img
+            src="https://qx-shooz.myshopify.com/cdn/shop/files/grid-three-1.png?v=1731045511&width=1920"
+            alt=""
+            className=""
+          />
+        </div>
+
+        <div className="relative mt-18 justify-center  flex w-120 h-70 ml-10 mb-15 gap-10">
+          <div className="absolute text-black left-15 mt-15">
+            <h1 className="font-semibold">LATEST</h1>
+            <p className="font-bold text-3xl mt-4 mb-4">
+              Women <br /> Collections
+            </p>
+            <button className="underline text-orange-900">SHOP NOW</button>
+          </div>
+          <img
+            src="https://qx-shooz.myshopify.com/cdn/shop/files/grid-three-3.png?v=1731045510&width=1920"
+            alt=""
+          />
+        </div>
+
+        <div className="relative mt-18 justify-center  flex w-120 h-70 ml-10 mb-15 mr-10 gap-10">
+          <div className="absolute text-black left-15 mt-15">
+            <h1 className="font-semibold">COMFORT</h1>
+            <p className="font-bold text-3xl mt-4 mb-4">
+              Kid <br /> Collections
+            </p>
+            <button className="underline text-orange-900">SHOP NOW</button>
+          </div>
+          <img
+            src="https://qx-shooz.myshopify.com/cdn/shop/files/grid-three-2.png?v=1731045516&width=1920"
+            alt=""
+          />
+        </div>
+      </div>
+
+      {/* page 3 */}
+      <div className=" justify-center ">
+        <div className="justyfy-center text-center mb-5">
+          <h1>THE LATEST TRENDS IN ATHLETIC FOOTWEAR</h1>
+        </div>
+        <div className="justyfy-center text-center mb-15 text-6xl">
+          <p>
+            <b>Sneakers & Kicks</b>
+          </p>
+        </div>
+        <div className="flex justify-center gap-5 mb-10 ">
+          <button>FEATURED</button>
+          <button>BEST SELLERS</button>
+          <button>NEW ARRIVALS</button>
+        </div>
+      </div>
+
+      {/* page 4 */}
+      <div className="flex">
+        {/* shoe 1 */}
+        <div className="">
+          <img
+            src="https://qx-shooz.myshopify.com/cdn/shop/files/product-4_a9f5532a-47cd-4f32-8958-57ee765f0a27.jpg?v=1731311278&width=720"
+            alt=""
+          />
+          <h1>$25.00</h1>
+          <h1>Classic White Tennis Sneakers</h1>
+          <h1>FSporty
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Home;

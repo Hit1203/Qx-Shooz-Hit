@@ -1,0 +1,14 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+
+function Wishlist() {
+  return (
+    <div>
+        <div className="">
+            <Link className="text-orange-500" to="/">Home</Link> / <span className="text-gray-500">Wishlist</span>
+        </div>
+    </div>
+  )
+}
+
+export default Wishlist
